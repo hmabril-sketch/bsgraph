@@ -1,0 +1,110 @@
+{
+ "dataset": "ENZYMES",
+ "source": "tu:data/TU/ENZYMES/ENZYMES_A.txt",
+ "splits": "public:external/gnn-comparison/data_splits/CHEMICAL/ENZYMES_splits.json",
+ "label_blocks": {
+  "n_runs": 6,
+  "n_classes": 6,
+  "first_runs": [
+   [
+    5,
+    100
+   ],
+   [
+    4,
+    100
+   ],
+   [
+    0,
+    100
+   ],
+   [
+    1,
+    100
+   ],
+   [
+    2,
+    100
+   ],
+   [
+    3,
+    100
+   ]
+  ],
+  "class_blocks": true
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.2249712825058576,
+   "top": [
+    [
+     0.2249712825058576,
+     "s2_c_q25"
+    ],
+    [
+     0.22133406745234419,
+     "s2_c_mean"
+    ],
+    [
+     0.22055158758728416,
+     "s2_c_q50"
+    ],
+    [
+     0.21936303714233285,
+     "s2_F_q25"
+    ],
+    [
+     0.21789671149085468,
+     "s2_r_q25"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.21877204130398997,
+   "top": [
+    [
+     0.21877204130398997,
+     "avg_clustering"
+    ],
+    [
+     0.16167944069332404,
+     "max_cliques"
+    ],
+    [
+     0.09901123703074016,
+     "n"
+    ],
+    [
+     0.09289097491968813,
+     "m"
+    ],
+    [
+     0.08651602553358134,
+     "cycle_rank"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 4.278999341522649e-07,
+   "max_abs_value": 2923.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 149.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.17555555555555555,
+  "acc_std": 0.04480410034145767,
+  "majority_rate": 0.16666666666666666,
+  "chance_uniform": 0.16666666666666666,
+  "ok": true
+ },
+ "ok": true
+}

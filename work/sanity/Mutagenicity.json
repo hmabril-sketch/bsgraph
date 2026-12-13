@@ -1,0 +1,126 @@
+{
+ "dataset": "Mutagenicity",
+ "source": "tu:data/TU/Mutagenicity/Mutagenicity_A.txt",
+ "splits": "generated:work/splits/Mutagenicity_splits.json",
+ "label_blocks": {
+  "n_runs": 2131,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "class_blocks": false
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.032287688854192795,
+   "top": [
+    [
+     0.032287688854192795,
+     "s1_Phi_q75"
+    ],
+    [
+     0.02725205099949977,
+     "s4_r_std"
+    ],
+    [
+     0.026346436422197396,
+     "s1_Phi_mean"
+    ],
+    [
+     0.02560378577105123,
+     "s3_r_q75"
+    ],
+    [
+     0.024815752271643864,
+     "s2_c_mean"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.02377113184797133,
+   "top": [
+    [
+     0.02377113184797133,
+     "triangles"
+    ],
+    [
+     0.022946010379113906,
+     "avg_clustering"
+    ],
+    [
+     0.00583863968483883,
+     "m"
+    ],
+    [
+     0.005694824308221086,
+     "n"
+    ],
+    [
+     0.0046150475817180025,
+     "max_cliques"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 1.2189285314434528e-07,
+   "max_abs_value": 1202.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 118.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.539465310075457,
+  "acc_std": 0.024999292367161464,
+  "majority_rate": 0.5536084851279687,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

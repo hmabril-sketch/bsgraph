@@ -1,0 +1,126 @@
+{
+ "dataset": "MUTAG",
+ "source": "tu:data/TU/MUTAG/MUTAG_A.txt",
+ "splits": "generated:work/splits/MUTAG_splits.json",
+ "label_blocks": {
+  "n_runs": 80,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "class_blocks": false
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.19002193319729904,
+   "top": [
+    [
+     0.19002193319729904,
+     "s2_c_mean"
+    ],
+    [
+     0.17891471013965862,
+     "s2_c_std"
+    ],
+    [
+     0.17295371461849016,
+     "s1_r_std"
+    ],
+    [
+     0.16378292098365416,
+     "s6_r_std"
+    ],
+    [
+     0.15811962432755433,
+     "s2_Phi_q25"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.11127083132041071,
+   "top": [
+    [
+     0.11127083132041071,
+     "cycle_rank"
+    ],
+    [
+     0.10991958612150148,
+     "density"
+    ],
+    [
+     0.06401839292357188,
+     "max_cliques"
+    ],
+    [
+     0.06401839292357188,
+     "m"
+    ],
+    [
+     0.05527676521864312,
+     "n"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 1.2227948786858178e-07,
+   "max_abs_value": 302.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 30.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.6058479532163743,
+  "acc_std": 0.09814113074057627,
+  "majority_rate": 0.6648936170212766,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

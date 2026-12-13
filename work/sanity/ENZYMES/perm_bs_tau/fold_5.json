@@ -1,0 +1,25 @@
+{
+ "fold": 5,
+ "best_params": {
+  "clf": "gb",
+  "gb_learning_rate": 0.21100023223926628,
+  "gb_max_iter": 300,
+  "gb_max_leaf_nodes": 9,
+  "gb_l2": 0.5755816232556157,
+  "r": 1
+ },
+ "inner_score": 0.24074074074074073,
+ "selection_metric": "accuracy",
+ "test_acc": 0.18333333333333332,
+ "test_acc_runs": [
+  0.18333333333333332,
+  0.18333333333333332,
+  0.18333333333333332
+ ],
+ "test_bacc": 0.1865079365079365,
+ "n_trials": 20,
+ "seconds_search": 8.610991999999897,
+ "seconds_refit": 1.9136340000004566,
+ "n_train": 540,
+ "n_test": 60
+}

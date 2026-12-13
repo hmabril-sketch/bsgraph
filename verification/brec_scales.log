@@ -1,0 +1,8 @@
+k=1: stats 0, rank 3, nuclear 212, all 212 {'Basic': 60, 'Regular': 50, 'Extension': 99, 'CFI': 3, '4-Vertex': 0, 'Dist.Reg': 0}
+k=2: stats 159, rank 62, nuclear 263, all 267 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 5, '4-Vertex': 0, 'Dist.Reg': 2}
+k=3: stats 203, rank 74, nuclear 263, all 270 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 8, '4-Vertex': 0, 'Dist.Reg': 2}
+k=4: stats 205, rank 74, nuclear 263, all 270 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 8, '4-Vertex': 0, 'Dist.Reg': 2}
+k=5: stats 211, rank 74, nuclear 265, all 271 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 9, '4-Vertex': 0, 'Dist.Reg': 2}
+k=6: stats 211, rank 74, nuclear 272, all 278 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 16, '4-Vertex': 0, 'Dist.Reg': 2}
+k=7: stats 217, rank 74, nuclear 288, all 292 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 30, '4-Vertex': 0, 'Dist.Reg': 2}
+k=8: stats 218, rank 74, nuclear 288, all 292 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 30, '4-Vertex': 0, 'Dist.Reg': 2}

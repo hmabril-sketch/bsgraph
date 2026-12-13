@@ -1,0 +1,22 @@
+{
+ "fold": 8,
+ "best_params": {
+  "clf": "svm_lin",
+  "svmlin_C": 0.009350200023099522,
+  "r": 5
+ },
+ "inner_score": 0.6336633663366337,
+ "selection_metric": "accuracy",
+ "test_acc": 0.5135135135135135,
+ "test_acc_runs": [
+  0.5135135135135135,
+  0.5135135135135135,
+  0.5135135135135135
+ ],
+ "test_bacc": 0.4954456733897203,
+ "n_trials": 20,
+ "seconds_search": 5.576608700001088,
+ "seconds_refit": 0.051123599998391,
+ "n_train": 1002,
+ "n_test": 111
+}

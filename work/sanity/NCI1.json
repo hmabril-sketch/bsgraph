@@ -1,0 +1,102 @@
+{
+ "dataset": "NCI1",
+ "source": "tu:data/TU/NCI1/NCI1_A.txt",
+ "splits": "public:external/gnn-comparison/data_splits/CHEMICAL/NCI1_splits.json",
+ "label_blocks": {
+  "n_runs": 4,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    0,
+    1650
+   ],
+   [
+    1,
+    1646
+   ],
+   [
+    0,
+    403
+   ],
+   [
+    1,
+    411
+   ]
+  ],
+  "class_blocks": true
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.2303115557239785,
+   "top": [
+    [
+     0.2303115557239785,
+     "s2_rank"
+    ],
+    [
+     0.23030275044185033,
+     "s3_rank"
+    ],
+    [
+     0.2265411158383658,
+     "s4_rank"
+    ],
+    [
+     0.2264803102379662,
+     "s1_rank"
+    ],
+    [
+     0.22542972042861414,
+     "s1_nuclear"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.23198557489513288,
+   "top": [
+    [
+     0.23198557489513288,
+     "n"
+    ],
+    [
+     0.22423906534915128,
+     "max_cliques"
+    ],
+    [
+     0.2234980771895804,
+     "m"
+    ],
+    [
+     0.1325193708661702,
+     "cycle_rank"
+    ],
+    [
+     0.06744910134828487,
+     "triangles"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 1.1611294326030475e-07,
+   "max_abs_value": 903.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 99.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.5055830533714593,
+  "acc_std": 0.0299832535072975,
+  "majority_rate": 0.5004866180048662,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

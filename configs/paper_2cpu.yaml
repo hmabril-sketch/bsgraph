@@ -1,0 +1,55 @@
+# Full experimental setup of the paper (Section 6).
+# Relative paths are resolved from the repository root.
+
+data_root: data/TU                 # contains NAME/NAME_A.txt, ... (see scripts/fetch_data.sh)
+format: tu
+external_splits_dir: external/gnn-comparison/data_splits
+features_dir: work/features
+results_dir: work/results
+splits_dir: work/splits            # generated splits for datasets without public ones
+tables_dir: work/tables
+sanity_dir: work/sanity
+seed: 42
+n_jobs: 2                          # this run: 2-vCPU cloud container
+
+features:
+  r_max: 8                         # number of scales computed and offered to model selection
+  s_cap: 64                        # scales iterated to detect the period (metadata only)
+  spectral_max_dim: 2500           # nuclear norm skipped (imputed) if min(n, m) is larger
+  wl_h_max: 5
+  clique_cap: 1000000
+  ldp_bins: 32
+
+evaluation:
+  trials: 100                      # Optuna trials per outer fold
+  n_refits: 3
+  selection_metric: accuracy       # or balanced_accuracy
+  smote: false
+  classifiers: null                # null = all applicable (dt, rf, gb, svm_lin, svm_rbf, mlp)
+
+datasets:
+  - {name: MUTAG}
+  - {name: PTC_MR}
+  - {name: NCI1,          splits: CHEMICAL/NCI1_splits.json}
+  - {name: NCI109}
+  - {name: PROTEINS,      splits: CHEMICAL/PROTEINS_full_splits.json}
+  - {name: DD,            splits: CHEMICAL/DD_splits.json}
+  - {name: ENZYMES,       splits: CHEMICAL/ENZYMES_splits.json}
+  - {name: IMDB-BINARY,   splits: COLLABORATIVE_DEGREE/IMDB-BINARY_splits.json}
+  - {name: IMDB-MULTI,    splits: COLLABORATIVE_DEGREE/IMDB-MULTI_splits.json}
+  - {name: REDDIT-BINARY, splits: COLLABORATIVE_DEGREE/REDDIT-BINARY_splits.json}
+  - {name: Mutagenicity}
+  - {name: BZR}
+  - {name: COX2}
+
+variants: [deg_hist, ldp, netlsd, wl, wl_labels, tau, bs, bs_tau, wl_bs_tau]
+
+ablations:
+  variants: [bs_r1, bs_real, bs_rank, bs_deg, bs_spec]
+  datasets: [MUTAG, PTC_MR, NCI1, NCI109, PROTEINS, DD, ENZYMES, IMDB-BINARY, IMDB-MULTI, REDDIT-BINARY, Mutagenicity, BZR, COX2]
+
+expressivity:
+  brec: external/BREC/brec_v3.npy
+  r: 6
+  fwl_max_n: 64                    # 2-FWL is O(n^3) memory; larger pairs are reported as not computed
+  tests: [1wl, 2fwl, triangles, bs, bs_deg, bs_rank]

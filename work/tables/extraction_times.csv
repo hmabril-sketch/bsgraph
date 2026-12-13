@@ -1,0 +1,6 @@
+dataset,graphs,bs_extraction_s,wl_extraction_s,cpu,python,numpy,r_max,wl_h_max
+MUTAG,188,0.448,0.023,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",3.15.2,2.5.5,8,5
+IMDB-BINARY,1000,1.782,0.168,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",3.15.2,2.5.5,8,5
+NCI1,4110,13.912,0.772,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",3.15.2,2.5.5,8,5
+DD,1178,285.627,2.252,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",3.15.2,2.5.5,8,5
+REDDIT-BINARY,2000,990.822,3.848,"Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",3.15.2,2.5.5,8,5

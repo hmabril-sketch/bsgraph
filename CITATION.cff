@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "bsgraph: boundary-scale graph embeddings and leakage-free evaluation"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/hmabril-sketch/bsgraph"
+authors:
+  - family-names: "Molina-Abril"
+    given-names: "Helena"
+  - family-names: "Morón-Fernández"
+    given-names: "María José"
+  - family-names: "Díaz-del-Río"
+    given-names: "Fernando"
+  - family-names: "Real"
+    given-names: "Pedro"
+preferred-citation:
+  type: article
+  title: "Boundary-scale graph embeddings and the Weisfeiler-Leman hierarchy"
+  journal: "Pattern Recognition Letters"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: "Molina-Abril"
+      given-names: "Helena"
+    - family-names: "Morón-Fernández"
+      given-names: "María José"
+    - family-names: "Díaz-del-Río"
+      given-names: "Fernando"
+    - family-names: "Real"
+      given-names: "Pedro"
+references:
+  - type: article
+    title: "Generating (co)homological information using boundary scale"
+    journal: "Pattern Recognition Letters"
+    volume: 133
+    start: 240
+    end: 246
+    year: 2020
+    doi: "10.1016/j.patrec.2020.02.028"
+    authors:
+      - family-names: "Molina-Abril"
+        given-names: "H."
+      - family-names: "Real"
+        given-names: "P."
+      - family-names: "Díaz-del-Río"
+        given-names: "F."

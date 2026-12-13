@@ -1,0 +1,126 @@
+{
+ "dataset": "COX2",
+ "source": "tu:data/TU/COX2/COX2_A.txt",
+ "splits": "generated:work/splits/COX2_splits.json",
+ "label_blocks": {
+  "n_runs": 120,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "class_blocks": false
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.5416469096997897,
+   "top": [
+    [
+     0.5416469096997897,
+     "s5_c_q75"
+    ],
+    [
+     0.47157102631779946,
+     "s1_r_mean"
+    ],
+    [
+     0.39354724976335714,
+     "s5_Phi_std"
+    ],
+    [
+     0.38788476974948716,
+     "s5_F_q75"
+    ],
+    [
+     0.3773354553918505,
+     "s7_Phi_std"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.47157102631779946,
+   "top": [
+    [
+     0.47157102631779946,
+     "density"
+    ],
+    [
+     0.4518654757458697,
+     "cycle_rank"
+    ],
+    [
+     0.3026099888769258,
+     "triangles"
+    ],
+    [
+     0.3025603113934089,
+     "avg_clustering"
+    ],
+    [
+     0.09857038702760623,
+     "m"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 1.542063330361998e-07,
+   "max_abs_value": 759.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 57.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.7523435090965156,
+  "acc_std": 0.05652435707166687,
+  "majority_rate": 0.7815845824411135,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

@@ -1,0 +1,21 @@
+Table 2 cells compared: 114; mismatches: 0
+
+Paired tests (acc), Holm over datasets:  default scipy (as significance.py)  |  exact (zeros dropped)
+bs_tau vs wl: higher 6, lower 7 | default: wins ['REDDIT-BINARY'] losses ['Mutagenicity'] | exact: wins ['REDDIT-BINARY'] losses ['Mutagenicity']
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 12 of 13 ; min p default/exact: 0.0020/0.0020
+bs_tau vs deg_hist: higher 12, lower 1 | default: wins ['DD', 'ENZYMES', 'Mutagenicity', 'NCI1', 'NCI109', 'PROTEINS', 'REDDIT-BINARY'] losses [] | exact: wins ['DD', 'ENZYMES', 'Mutagenicity', 'NCI1', 'NCI109', 'PROTEINS', 'REDDIT-BINARY'] losses []
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 10 of 13 ; min p default/exact: 0.0020/0.0020
+bs_tau vs ldp: higher 10, lower 3 | default: wins ['ENZYMES', 'NCI1', 'NCI109', 'PROTEINS', 'REDDIT-BINARY'] losses [] | exact: wins ['ENZYMES', 'NCI1', 'NCI109', 'PROTEINS', 'REDDIT-BINARY'] losses []
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 11 of 13 ; min p default/exact: 0.0020/0.0020
+bs_tau vs netlsd: higher 13, lower 0 | default: wins ['Mutagenicity', 'NCI1', 'NCI109', 'REDDIT-BINARY'] losses [] | exact: wins ['Mutagenicity', 'NCI1', 'NCI109', 'REDDIT-BINARY'] losses []
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 10 of 13 ; min p default/exact: 0.0020/0.0020
+bs vs bs_tau: higher 5, lower 8 | default: wins [] losses [] | exact: wins [] losses []
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 12 of 13 ; min p default/exact: 0.0469/0.0469
+tau vs bs_tau: higher 2, lower 11 | default: wins [] losses ['IMDB-BINARY', 'Mutagenicity', 'NCI1', 'NCI109', 'REDDIT-BINARY'] | exact: wins [] losses ['IMDB-BINARY', 'Mutagenicity', 'NCI1', 'NCI109', 'REDDIT-BINARY']
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 11 of 13 ; min p default/exact: 0.0020/0.0020
+wl_bs_tau vs wl: higher 8, lower 5 | default: wins ['REDDIT-BINARY'] losses [] | exact: wins ['REDDIT-BINARY'] losses []
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 11 of 13 ; min p default/exact: 0.0020/0.0020
+bs vs bs_r1: higher 3, lower 0 | default: wins ['NCI1', 'PROTEINS', 'IMDB-BINARY'] losses [] | exact: wins ['NCI1', 'PROTEINS', 'IMDB-BINARY'] losses []
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 2 of 3 ; min p default/exact: 0.0020/0.0020
+bs vs bs_real: higher 3, lower 0 | default: wins [] losses [] | exact: wins [] losses []
+     datasets with zeros or tied |d| (scipy default then uses the normal approximation): 3 of 3 ; min p default/exact: 0.1309/0.1309

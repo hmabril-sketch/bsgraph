@@ -1,0 +1,7 @@
+family                  pairs          1-WL         2-FWL     triangles  BS deg./str.   BS spectrum       BS rank      BS (all)
+C6 vs 2C3                   1             0             1             1             1             1             1             1   (0 s)
+Random cubic             2493             0          2493          2101          2493          2493          2030          2493   (4 s)
+Shrikhande vs rook          1             0             0             0             0             1             0             1   (0 s)
+CFI(K4), CFI(K3,3)          2             0             0             0             0             0             0             0   (1 s)
+CSL                        45             0            45             9            45            45             0            45   (1 s)
+EXP                       600             0           600             0           600           600           600           600   (11 s)

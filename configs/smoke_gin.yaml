@@ -1,0 +1,43 @@
+# Quick end-to-end test on the copies distributed with the GIN repository
+# (scripts/fetch_data.sh --gin). NOT for the paper: graph order and preprocessing
+# differ from the TU originals and the trial budget is tiny.
+
+data_root: data/gin
+format: gin
+features_dir: work_smoke/features
+results_dir: work_smoke/results
+splits_dir: work_smoke/splits
+tables_dir: work_smoke/tables
+sanity_dir: work_smoke/sanity
+seed: 42
+n_jobs: 2
+
+features:
+  r_max: 8
+  s_cap: 64
+  spectral_max_dim: 2500
+  wl_h_max: 3
+  clique_cap: 100000
+  ldp_bins: 16
+
+evaluation:
+  trials: 10
+  n_refits: 1
+  selection_metric: accuracy
+  smote: false
+  classifiers: null
+
+datasets:
+  - {name: MUTAG}
+  - {name: PROTEINS}
+
+variants: [deg_hist, wl, tau, bs, bs_tau, wl_bs_tau]
+ablations:
+  variants: [bs_r1, bs_real, bs_rank]
+  datasets: [MUTAG]
+
+expressivity:
+  brec: external/BREC/brec_v3.npy
+  r: 6
+  fwl_max_n: 64
+  tests: [1wl, 2fwl, triangles, bs, bs_deg, bs_rank]

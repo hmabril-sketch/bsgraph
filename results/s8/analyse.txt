@@ -1,0 +1,71 @@
+== Data and protocol
+37 datasets (462,291 graphs); 22 with at most 4000 graphs, 15 larger; outer folds per descriptor set and classifier: 295; imbalanced (majority >= 80%): 13 = ['AIDS', 'MCF-7', 'MCF-7H', 'MOLT-4', 'MOLT-4H', 'NCI-H23', 'NCI-H23H', 'OVCAR-8', 'OVCAR-8H', 'P388', 'P388H', 'PC-3', 'PC-3H']
+with the excluded datasets (41): classical + block + inter-scale vs classical +0.61 points, p=0.018
+
+== Table S5 (mean balanced accuracy and minority PR-AUC on the imbalanced datasets, %)
+Base                                       BAcc  58.35  PR-AUC  20.50
+Classical                                  BAcc  60.63  PR-AUC  27.66  +2.29 vs BASE_ONLY          W/T/L 77/16/18  p=1.4e-04
+Boundary-scale block alone                 BAcc  60.16  PR-AUC  28.23  -0.48 vs STRONG_BASE        W/T/L 41/11/59  p=0.11
+Classical + block                          BAcc  61.10  PR-AUC  30.30  +0.46 vs STRONG_BASE        W/T/L 65/16/30  p=0.016
+Classical + block + inter-scale            BAcc  61.44  PR-AUC  31.38  +0.81 vs STRONG_BASE        W/T/L 64/18/29  p=0.0025
+  inter-scale over classical + block       BAcc  61.44  PR-AUC  31.38  +0.34 vs STRONG_BASE_HY     W/T/L 54/14/43  p=0.16
+Classical + block + inter-scale + ranks    BAcc  61.33  PR-AUC  31.60  -0.12 vs STRONG_BASE_HY_HX  W/T/L 49/15/47  p=0.59
+LDP                                        BAcc  58.69  PR-AUC  23.72  -1.95 vs STRONG_BASE        W/T/L 27/10/74  p=0.0014
+NetLSD                                     BAcc  58.92  PR-AUC  21.80  -1.71 vs STRONG_BASE        W/T/L 17/12/82  p=4.8e-04
+Laplacian spectrum                         BAcc  59.70  PR-AUC  25.48  -0.94 vs STRONG_BASE        W/T/L 31/14/66  p=0.069
+LDP + block + inter-scale                  BAcc  61.28  PR-AUC  31.97  +2.60 vs LDP                W/T/L 86/8/17   p=6.0e-06
+NetLSD + block + inter-scale               BAcc  61.02  PR-AUC  30.11  +2.10 vs NETLSD             W/T/L 89/7/15   p=4.0e-06
+
+== Table S6 (classical + block + inter-scale vs classical)
+All                                        37  +0.81 (median over pairs +0.55)  W/T/L 64/18/29  p=0.0025
+Imbalanced (majority >= 80%)               13  +0.94 (median over pairs +0.74)  W/T/L 25/7/7    p=0.0024
+Balanced or moderate                       24  +0.74 (median over pairs +0.53)  W/T/L 39/11/22  p=0.075
+Without PROTEINS_full                      36  +0.84 (median over pairs +0.67)  W/T/L 64/17/27  p=0.002
+Without PROTEINS_full and the H variants   30  +0.81 (median over pairs +0.67)  W/T/L 52/14/24  p=0.0099
+Families of related datasets               19  +0.82 (median over families +0.66)  W/T/L 12/2/5    p=0.06
+Families, each screen with its H variant   24  +0.86 (median over families +0.68)  W/T/L 17/2/5    p=0.0072
+Imbalanced, minority PR-AUC                13  +3.71           p=4.9e-04
+Gradient boosting                          37  +0.99  W/T/L 24/4/9
+Random forest                              37  +1.12  W/T/L 22/6/9
+SVM                                        37  +0.31  W/T/L 18/8/11
+
+== Scales and attribution
+LEVEL_0       vs base: +0.71 points, W/T/L 68/14/29, p=0.018
+LEVEL_1       vs base: +1.15 points, W/T/L 75/11/25, p=4.0e-05
+LEVEL_2       vs base: +1.04 points, W/T/L 69/11/31, p=0.0086
+LEVEL_3       vs base: +0.61 points, W/T/L 63/12/36, p=0.046
+CUMUL_1       vs base: +1.42 points, W/T/L 79/6/26, p=1.9e-04
+CUMUL_2       vs base: +1.88 points, W/T/L 80/10/21, p=2.9e-04
+ALL_FEATURES  vs base: +2.00 points, W/T/L 80/9/22, p=1.0e-04
+best single scale vs mean diameter  : Spearman rho=+0.22, p=0.19
+best single scale vs mean cycle_rank: Spearman rho=+0.29, p=0.082
+best single scale vs mean order     : Spearman rho=+0.23, p=0.17
+best single scale (BS_s): {2: 11, 3: 14, 4: 6, 5: 6}
+Shapley methods: {('GBC', 'TreeSHAP'): 34, ('GBC', 'mc_shapley_fallback'): 3, ('RF', 'TreeSHAP'): 37}
+Largest Shapley shares (mean over datasets, %; sorted by the mean of the two models):
+model                      GBC   RF  mean
+feature                                  
+Hy-Dist-Strengh-Nodes - 1  3.9  2.7   3.3
+st-nlap-lambda2            3.8  2.6   3.2
+hx-nuc-ratio-01            3.8  2.5   3.1
+hx-nuc-ratio-23            3.8  2.3   3.0
+hx-dens-ratio-03           3.2  2.3   2.7
+st-nlap-std                3.3  2.1   2.7
+st-sp-avg-path             3.1  2.2   2.6
+hx-nuc-ratio-12            3.2  1.8   2.5
+Share by domain (%; datasets per domain {'Molecular': 24, 'Protein': 4, 'Social': 3, 'Neuroimaging': 3, 'Synthetic': 2}):
+model                                       GBC    RF
+domain       group                                   
+Molecular    boundary-scale + inter-scale  52.0  56.0
+             classical                     48.0  44.0
+Neuroimaging boundary-scale + inter-scale  46.0  52.0
+             classical                     54.0  48.0
+Protein      boundary-scale + inter-scale  41.0  49.0
+             classical                     59.0  51.0
+Social       boundary-scale + inter-scale  36.0  42.0
+             classical                     64.0  58.0
+Synthetic    boundary-scale + inter-scale  46.0  56.0
+             classical                     54.0  44.0
+
+== Node labels (11 datasets: BZR, COX2, DHFR, ENZYMES, MCF-7, MOLT-4, MUTAG, Mutagenicity, NCI1, NCI109, PROTEINS)
+with labels: block + inter-scale add +0.99 points (W/T/L 22/1/10, p=0.042); without labels on the same datasets: +1.72 (W/T/L 27/1/5, p=0.002)

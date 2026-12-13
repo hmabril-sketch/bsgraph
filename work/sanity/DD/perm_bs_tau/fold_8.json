@@ -1,0 +1,23 @@
+{
+ "fold": 8,
+ "best_params": {
+  "clf": "svm_rbf",
+  "svmrbf_C": 0.1366377976850568,
+  "svmrbf_gamma": 0.043601937107183575,
+  "r": 4
+ },
+ "inner_score": 0.6355140186915887,
+ "selection_metric": "accuracy",
+ "test_acc": 0.5811965811965812,
+ "test_acc_runs": [
+  0.5811965811965812,
+  0.5811965811965812,
+  0.5811965811965812
+ ],
+ "test_bacc": 0.5,
+ "n_trials": 20,
+ "seconds_search": 6.912622199999532,
+ "seconds_refit": 0.11538809999910882,
+ "n_train": 1061,
+ "n_test": 117
+}

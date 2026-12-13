@@ -1,0 +1,53 @@
+# SVM-only check (Section 6 and Supplementary Section S9): f_BS and f_BS+tau evaluated with the same
+# linear and RBF SVMs as the WL embeddings; everything else as in configs/paper.yaml.
+# Relative paths are resolved from the repository root.
+
+data_root: data/TU                 # contains NAME/NAME_A.txt, ... (see scripts/fetch_data.sh)
+format: tu
+external_splits_dir: external/gnn-comparison/data_splits
+features_dir: work/features
+results_dir: work/results_svm
+splits_dir: work/splits            # generated splits for datasets without public ones
+tables_dir: work/tables_svm
+sanity_dir: work/sanity
+seed: 42
+n_jobs: 8                          # folds evaluated in parallel / graphs processed in parallel
+
+features:
+  r_max: 8                         # number of scales computed and offered to model selection
+  s_cap: 64                        # scales iterated to detect the period (metadata only)
+  spectral_max_dim: 2500           # nuclear norm skipped (imputed) if min(n, m) is larger
+  wl_h_max: 5
+  clique_cap: 1000000
+  ldp_bins: 32
+
+evaluation:
+  trials: 100                      # Optuna trials per outer fold
+  n_refits: 3
+  selection_metric: accuracy       # or balanced_accuracy
+  smote: false
+  classifiers: [svm_lin, svm_rbf]
+
+datasets:
+  - {name: MUTAG}
+  - {name: PTC_MR}
+  - {name: NCI1,          splits: CHEMICAL/NCI1_splits.json}
+  - {name: NCI109}
+  - {name: PROTEINS,      splits: CHEMICAL/PROTEINS_full_splits.json}
+  - {name: DD,            splits: CHEMICAL/DD_splits.json}
+  - {name: ENZYMES,       splits: CHEMICAL/ENZYMES_splits.json}
+  - {name: IMDB-BINARY,   splits: COLLABORATIVE_DEGREE/IMDB-BINARY_splits.json}
+  - {name: IMDB-MULTI,    splits: COLLABORATIVE_DEGREE/IMDB-MULTI_splits.json}
+  - {name: REDDIT-BINARY, splits: COLLABORATIVE_DEGREE/REDDIT-BINARY_splits.json}
+  - {name: Mutagenicity}
+  - {name: BZR}
+  - {name: COX2}
+
+variants: [bs, bs_tau]
+
+
+expressivity:
+  brec: external/BREC/brec_v3.npy
+  r: 6
+  fwl_max_n: 64                    # 2-FWL is O(n^3) memory; larger pairs are reported as not computed
+  tests: [1wl, 2fwl, triangles, bs, bs_deg, bs_rank]

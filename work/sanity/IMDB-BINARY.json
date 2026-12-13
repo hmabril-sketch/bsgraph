@@ -1,0 +1,94 @@
+{
+ "dataset": "IMDB-BINARY",
+ "source": "tu:data/TU/IMDB-BINARY/IMDB-BINARY_A.txt",
+ "splits": "public:external/gnn-comparison/data_splits/COLLABORATIVE_DEGREE/IMDB-BINARY_splits.json",
+ "label_blocks": {
+  "n_runs": 2,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    0,
+    500
+   ],
+   [
+    1,
+    500
+   ]
+  ],
+  "class_blocks": true
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.26454361901026585,
+   "top": [
+    [
+     0.26454361901026585,
+     "s1_r_mean"
+    ],
+    [
+     0.24615312076778814,
+     "s1_Phi_q50"
+    ],
+    [
+     0.24534973127768325,
+     "s1_r_q25"
+    ],
+    [
+     0.24401012205991982,
+     "s1_r_q50"
+    ],
+    [
+     0.23780952839702352,
+     "s1_F_q50"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.26454361901026585,
+   "top": [
+    [
+     0.26454361901026585,
+     "density"
+    ],
+    [
+     0.22454104164297803,
+     "triangles"
+    ],
+    [
+     0.19643570007606065,
+     "cycle_rank"
+    ],
+    [
+     0.1654509573625566,
+     "m"
+    ],
+    [
+     0.09015703024300291,
+     "avg_clustering"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 9.050392861809087e-07,
+   "max_abs_value": 4148.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 4084.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.4776666666666666,
+  "acc_std": 0.052303600895795575,
+  "majority_rate": 0.5,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

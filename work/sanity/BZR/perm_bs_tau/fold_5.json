@@ -1,0 +1,24 @@
+{
+ "fold": 5,
+ "best_params": {
+  "clf": "dt",
+  "dt_max_depth": 3,
+  "dt_min_samples_leaf": 8,
+  "dt_criterion": "entropy",
+  "r": 4
+ },
+ "inner_score": 0.8648648648648649,
+ "selection_metric": "accuracy",
+ "test_acc": 0.8249999999999998,
+ "test_acc_runs": [
+  0.825,
+  0.825,
+  0.825
+ ],
+ "test_bacc": 0.5,
+ "n_trials": 20,
+ "seconds_search": 1.7460711000003357,
+ "seconds_refit": 0.026254500000504777,
+ "n_train": 365,
+ "n_test": 40
+}

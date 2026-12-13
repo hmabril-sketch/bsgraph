@@ -1,0 +1,126 @@
+{
+ "dataset": "PTC_MR",
+ "source": "tu:data/TU/PTC_MR/PTC_MR_A.txt",
+ "splits": "generated:work/splits/PTC_MR_splits.json",
+ "label_blocks": {
+  "n_runs": 170,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "class_blocks": false
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.10925835902276498,
+   "top": [
+    [
+     0.10925835902276498,
+     "s2_c_std"
+    ],
+    [
+     0.10806569499917501,
+     "s5_c_std"
+    ],
+    [
+     0.0993038914121446,
+     "s2_c_q25"
+    ],
+    [
+     0.07705351722053795,
+     "s5_c_q75"
+    ],
+    [
+     0.07445159699803727,
+     "s1_r_q25"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.02229520731462377,
+   "top": [
+    [
+     0.02229520731462377,
+     "triangles"
+    ],
+    [
+     0.02227552163493944,
+     "avg_clustering"
+    ],
+    [
+     0.021192662887472968,
+     "cycle_rank"
+    ],
+    [
+     0.019090391992518718,
+     "n"
+    ],
+    [
+     0.010225361640234824,
+     "m"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 1.2845567454178308e-07,
+   "max_abs_value": 523.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 71.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.5109243697478991,
+  "acc_std": 0.07576914313813651,
+  "majority_rate": 0.5581395348837209,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

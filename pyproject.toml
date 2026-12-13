@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsgraph"
+version = "1.0.0"
+description = "Boundary-scale graph embeddings: features, leakage-free evaluation and expressivity tests"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+  "networkx>=3.0",
+  "pandas>=2.0",
+  "optuna>=3.0",
+  "imbalanced-learn>=0.11",
+  "joblib>=1.2",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+s8 = ["shap>=0.45"]
+
+[project.scripts]
+bsgraph = "bsgraph.cli:main"
+
+[tool.setuptools]
+packages = ["bsgraph"]

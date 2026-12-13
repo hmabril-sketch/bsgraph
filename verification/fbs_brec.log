@@ -1,0 +1,13 @@
+s<=6 stats   211 {'Basic': 60, 'Regular': 50, 'Extension': 97, 'CFI': 4, '4-Vertex': 0, 'Dist.Reg': 0}
+s<=6 rank     74 {'Basic': 3, 'Regular': 35, 'Extension': 26, 'CFI': 8, '4-Vertex': 0, 'Dist.Reg': 2}
+s<=6 nuclear 272 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 12, '4-Vertex': 0, 'Dist.Reg': 0}
+s<=6 all     278 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 16, '4-Vertex': 0, 'Dist.Reg': 2}
+k=8 stats    218 {'Basic': 60, 'Regular': 50, 'Extension': 97, 'CFI': 11, '4-Vertex': 0, 'Dist.Reg': 0}
+k=8 rank      74 {'Basic': 3, 'Regular': 35, 'Extension': 26, 'CFI': 8, '4-Vertex': 0, 'Dist.Reg': 2}
+k=8 nuclear  288 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 28, '4-Vertex': 0, 'Dist.Reg': 0}
+k=8 all      292 {'Basic': 60, 'Regular': 100, 'Extension': 100, 'CFI': 30, '4-Vertex': 0, 'Dist.Reg': 2}
+separated beyond s=6 only by the nuclear norm, exact power sums differ at: {262: [7], 266: [7, 8], 269: [7], 271: [7], 285: [7], 291: [7], 295: [7], 308: [7], 314: [7, 8], 315: [7]}
+s<=6 stats = Table 1 degstr: True
+s<=6 nuclear = Table 1 spectrum: True
+s<=6 rank = Table 1 rank: True
+s<=6 all = Table 1 any: True

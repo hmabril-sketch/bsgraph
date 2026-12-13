@@ -1,0 +1,94 @@
+{
+ "dataset": "PROTEINS",
+ "source": "tu:data/TU/PROTEINS/PROTEINS_A.txt",
+ "splits": "public:external/gnn-comparison/data_splits/CHEMICAL/PROTEINS_full_splits.json",
+ "label_blocks": {
+  "n_runs": 2,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    0,
+    663
+   ],
+   [
+    1,
+    450
+   ]
+  ],
+  "class_blocks": true
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.4296176698620704,
+   "top": [
+    [
+     0.4296176698620704,
+     "s1_nuclear"
+    ],
+    [
+     0.41988743565733916,
+     "s3_nuclear"
+    ],
+    [
+     0.419528248609404,
+     "s4_nuclear"
+    ],
+    [
+     0.41875538674943985,
+     "s2_nuclear"
+    ],
+    [
+     0.4184716759590877,
+     "s2_rank"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.44772346505592786,
+   "top": [
+    [
+     0.44772346505592786,
+     "cycle_rank"
+    ],
+    [
+     0.4352811271058139,
+     "m"
+    ],
+    [
+     0.4303793418809432,
+     "triangles"
+    ],
+    [
+     0.41737099843081304,
+     "n"
+    ],
+    [
+     0.39252489356125814,
+     "max_cliques"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 6.288686336120008e-07,
+   "max_abs_value": 10573.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 1049.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.5703051265551264,
+  "acc_std": 0.0494604025082482,
+  "majority_rate": 0.5956873315363881,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

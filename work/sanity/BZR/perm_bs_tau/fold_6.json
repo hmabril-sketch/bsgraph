@@ -1,0 +1,25 @@
+{
+ "fold": 6,
+ "best_params": {
+  "clf": "rf",
+  "rf_n_estimators": 450,
+  "rf_max_depth": 4,
+  "rf_max_features": "log2",
+  "rf_min_samples_leaf": 6,
+  "r": 3
+ },
+ "inner_score": 0.8378378378378378,
+ "selection_metric": "accuracy",
+ "test_acc": 0.6999999999999998,
+ "test_acc_runs": [
+  0.7,
+  0.7,
+  0.7
+ ],
+ "test_bacc": 0.5,
+ "n_trials": 20,
+ "seconds_search": 2.001304599998548,
+ "seconds_refit": 0.7696746999990864,
+ "n_train": 365,
+ "n_test": 40
+}

@@ -1,0 +1,102 @@
+{
+ "dataset": "NCI109",
+ "source": "tu:data/TU/NCI109/NCI109_A.txt",
+ "splits": "generated:work/splits/NCI109_splits.json",
+ "label_blocks": {
+  "n_runs": 4,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    0,
+    1666
+   ],
+   [
+    1,
+    1664
+   ],
+   [
+    0,
+    382
+   ],
+   [
+    1,
+    415
+   ]
+  ],
+  "class_blocks": true
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.22184528985347593,
+   "top": [
+    [
+     0.22184528985347593,
+     "s2_rank"
+    ],
+    [
+     0.22124444131514878,
+     "s3_rank"
+    ],
+    [
+     0.2177066629261554,
+     "s4_rank"
+    ],
+    [
+     0.2164028817708038,
+     "s1_rank"
+    ],
+    [
+     0.21495056220189968,
+     "s1_nuclear"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.22229757443582443,
+   "top": [
+    [
+     0.22229757443582443,
+     "n"
+    ],
+    [
+     0.2141541734609489,
+     "max_cliques"
+    ],
+    [
+     0.2129339425756713,
+     "m"
+    ],
+    [
+     0.12701343690004152,
+     "cycle_rank"
+    ],
+    [
+     0.07927532197865876,
+     "triangles"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 1.947406360613968e-07,
+   "max_abs_value": 794.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 78.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.5065796484794345,
+  "acc_std": 0.02377462160967847,
+  "majority_rate": 0.5037557547855586,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

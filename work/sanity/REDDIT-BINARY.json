@@ -1,0 +1,98 @@
+{
+ "dataset": "REDDIT-BINARY",
+ "source": "tu:data/TU/REDDIT-BINARY/REDDIT-BINARY_A.txt",
+ "splits": "public:external/gnn-comparison/data_splits/COLLABORATIVE_DEGREE/REDDIT-BINARY_splits.json",
+ "label_blocks": {
+  "n_runs": 3,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    1,
+    500
+   ],
+   [
+    0,
+    1000
+   ],
+   [
+    1,
+    500
+   ]
+  ],
+  "class_blocks": true
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.5618032953020743,
+   "top": [
+    [
+     0.5618032953020743,
+     "s4_Phi_std"
+    ],
+    [
+     0.5602803080194325,
+     "s8_Phi_std"
+    ],
+    [
+     0.5598831528383458,
+     "s3_rank"
+    ],
+    [
+     0.5598050413946251,
+     "s4_rank"
+    ],
+    [
+     0.5596949471776593,
+     "s5_rank"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.5461414658825099,
+   "top": [
+    [
+     0.5461414658825099,
+     "max_cliques"
+    ],
+    [
+     0.5448696683454823,
+     "n"
+    ],
+    [
+     0.5414093174098155,
+     "m"
+    ],
+    [
+     0.48682438670805733,
+     "cycle_rank"
+    ],
+    [
+     0.4266071810649839,
+     "triangles"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 4.2909596231766045e-05,
+   "max_abs_value": 9585311.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 3630.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.4876666666666667,
+  "acc_std": 0.017097758137642884,
+  "majority_rate": 0.5,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

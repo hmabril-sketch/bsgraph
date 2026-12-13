@@ -1,0 +1,126 @@
+{
+ "dataset": "BZR",
+ "source": "tu:data/TU/BZR/BZR_A.txt",
+ "splits": "generated:work/splits/BZR_splits.json",
+ "label_blocks": {
+  "n_runs": 77,
+  "n_classes": 2,
+  "first_runs": [
+   [
+    0,
+    28
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    16
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    7
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "class_blocks": false
+ },
+ "index_correlation": {
+  "bs": {
+   "max_abs_spearman": 0.6813504333012215,
+   "top": [
+    [
+     0.6813504333012215,
+     "s7_c_q25"
+    ],
+    [
+     0.6021906984043809,
+     "s5_c_max"
+    ],
+    [
+     0.599861702966802,
+     "s7_F_q25"
+    ],
+    [
+     0.5189120259279377,
+     "s3_r_max"
+    ],
+    [
+     0.49306517079270434,
+     "s5_F_max"
+    ]
+   ]
+  },
+  "tau": {
+   "max_abs_spearman": 0.467270464630874,
+   "top": [
+    [
+     0.467270464630874,
+     "density"
+    ],
+    [
+     0.404280276024332,
+     "cycle_rank"
+    ],
+    [
+     0.11769206453440614,
+     "n"
+    ],
+    [
+     0.036611338709791254,
+     "avg_clustering"
+    ],
+    [
+     0.03645230414149674,
+     "triangles"
+    ]
+   ]
+  }
+ },
+ "invariance": {
+  "bs": {
+   "max_abs_diff": 9.126841860052082e-08,
+   "max_abs_value": 740.0,
+   "ok": true
+  },
+  "tau": {
+   "max_abs_diff": 0.0,
+   "max_abs_value": 58.0,
+   "ok": true
+  }
+ },
+ "label_permutation": {
+  "variant": "bs_tau",
+  "trials": 20,
+  "acc_mean": 0.7814634146341464,
+  "acc_std": 0.05504354749734015,
+  "majority_rate": 0.7876543209876543,
+  "chance_uniform": 0.5,
+  "ok": true
+ },
+ "ok": true
+}

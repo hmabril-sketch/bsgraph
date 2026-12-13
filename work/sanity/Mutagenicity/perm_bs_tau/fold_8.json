@@ -1,0 +1,24 @@
+{
+ "fold": 8,
+ "best_params": {
+  "clf": "dt",
+  "dt_max_depth": 2,
+  "dt_min_samples_leaf": 12,
+  "dt_criterion": "gini",
+  "r": 2
+ },
+ "inner_score": 0.5447570332480819,
+ "selection_metric": "accuracy",
+ "test_acc": 0.5658198614318707,
+ "test_acc_runs": [
+  0.5658198614318707,
+  0.5658198614318707,
+  0.5658198614318707
+ ],
+ "test_bacc": 0.5,
+ "n_trials": 20,
+ "seconds_search": 32.00032199999987,
+ "seconds_refit": 0.06291439999949944,
+ "n_train": 3904,
+ "n_test": 433
+}
